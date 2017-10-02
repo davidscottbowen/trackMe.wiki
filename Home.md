@@ -5,3 +5,4 @@
 
 10-2-2017
 * added mapview & displayview
+* added data format in display
