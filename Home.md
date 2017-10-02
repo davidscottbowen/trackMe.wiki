@@ -2,3 +2,6 @@
 * initialized project
 * installed cocoapods keychainswift
 * added login & home vc
+
+10-2-2017
+* added mapview & displayview
