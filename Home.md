@@ -14,3 +14,4 @@
 
 10-11-2017 
 * added persistence
+* installed Firebase
